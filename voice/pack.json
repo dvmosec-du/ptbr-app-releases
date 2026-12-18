@@ -1,0 +1,57 @@
+{
+  "version": 3,
+  "label": "第 3 版 · 48 kHz",
+  "format": "AAC-LC / M4A, mono, 48kHz, 48kbps, lowpass 11 kHz + de-esser, no PNS",
+  "count": 12788,
+  "index": {
+    "url": "https://raw.githubusercontent.com/dvmosec-du/ptbr-app-releases/voice-pack/v3/voice-index.json",
+    "bytes": 1297935,
+    "sha256": "fd9d62446417dabf8d71262e3663159ea2554ba684c9fae17ca4bb021c194b52"
+  },
+  "bank": {
+    "bytes": 222670293,
+    "sha256": "a1034441ffde69de04a419079d08ff15fa1c8d7038b36a8bfe3f06175b0c3ad9",
+    "parts": [
+      {
+        "url": "https://raw.githubusercontent.com/dvmosec-du/ptbr-app-releases/voice-pack/v3/voice.bank.000",
+        "bytes": 28000000,
+        "sha256": "0581ad602d6e28911bce8d9aa9c4e083355f3ac87ab01941eb76c74c1733a28a"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dvmosec-du/ptbr-app-releases/voice-pack/v3/voice.bank.001",
+        "bytes": 28000000,
+        "sha256": "df81763d44394840b5768a4feac839b05d5fd130164959ba04475bef0e3fa000"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dvmosec-du/ptbr-app-releases/voice-pack/v3/voice.bank.002",
+        "bytes": 28000000,
+        "sha256": "f11a798ceea40bbdb603a00bd5444900299ac6034939e66c757ff1587d74734e"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dvmosec-du/ptbr-app-releases/voice-pack/v3/voice.bank.003",
+        "bytes": 28000000,
+        "sha256": "98c29912203bd64d2dc300def83995871295b1889cff937b448b2728d440ff1c"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dvmosec-du/ptbr-app-releases/voice-pack/v3/voice.bank.004",
+        "bytes": 28000000,
+        "sha256": "76308ebf9d46ed511d1e230e2093987c9de93e6210ec1fdef2034a5d273e22b4"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dvmosec-du/ptbr-app-releases/voice-pack/v3/voice.bank.005",
+        "bytes": 28000000,
+        "sha256": "9b3c817b2963ab0cdb87c03762ba4eb4e8c32290a1b0adfeb99e9517bdc1da97"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dvmosec-du/ptbr-app-releases/voice-pack/v3/voice.bank.006",
+        "bytes": 28000000,
+        "sha256": "542ad1505b273b4b81b0eaa7a185af7c740d7d64326e104cb0e13d6351203acb"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dvmosec-du/ptbr-app-releases/voice-pack/v3/voice.bank.007",
+        "bytes": 26670293,
+        "sha256": "f9ea3518e2b20ddc7c1ad97bc88ee5873341ea686f8ec3ecf73b1f99eeff90c7"
+      }
+    ]
+  }
+}
