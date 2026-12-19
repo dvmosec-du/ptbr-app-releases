@@ -35,3 +35,5 @@ Android 2.7.0、Harmony 0.5.0 开始读取同一份 `catalog.json`。内置一�
 ## 与翻译项目的关系
 
 `meeting-captions-harmony/tools/glossary/README.md` 确认已有从本仓库导入术语的流程，目前使用固定快照。新生成的 `glossary.json` 提供 field=true 且 learn=true 的术语以及来源 ID，可作为该翻译项目下一次更新的输入。该项目自身的审校译法、用户自定义词优先，日常短句不作为强制术语。**本轮没有改动或发布会议字幕应用，不声称它已经自动同步云端。**
+
+- `catalog-version.json` 是几百字节的版本说明（version、label、lists、downloadBytes），应用启动时先查它，有新版才提醒下载整个词库。发布新词库时和 `catalog.json` 一起更新，最后发布。
